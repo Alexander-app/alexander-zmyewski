@@ -17,7 +17,7 @@
 - 🛒 [Task Hero Mobile](#) – E-commerce mobile app  
 - 👕 [Tailor AR](#) – AR try-on fashion app  
 - 🎥 [8Berry](#) – TikTok-style short video app  
-- 📈 [Streak App](#) – Habit tracker with gamification  
+- 📈 [Optima App](#) – Habit tracker with gamification  
 
 ## 📊 GitHub Stats  
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=alexz-dev&show_icons=true&theme=tokyonight)
